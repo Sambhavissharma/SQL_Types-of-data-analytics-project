@@ -1,0 +1,1 @@
+# SQL_Types-of-data-analytics-project
